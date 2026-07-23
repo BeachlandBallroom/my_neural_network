@@ -1,0 +1,3 @@
+EPOCHS = 500
+ALPHA = 0.001
+OPTIMIZER = "adam"
